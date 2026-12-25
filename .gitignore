@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+Lean/.lake/
+Lean/.runtime/
+Lean/run-logs/
+*.olean
+*.ilean
+*.bak
+.env

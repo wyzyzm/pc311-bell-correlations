@@ -1,0 +1,5 @@
+channel,sample_1_div_sqrt2,sample_2_div_sqrt2,sample_3_div_sqrt2,sample_4_div_sqrt2
+A0,3/5,-3/5,4/5,-4/5
+A1,3/5,-3/5,-4/5,4/5
+B0,1,-1,0,0
+B1,0,0,1,-1

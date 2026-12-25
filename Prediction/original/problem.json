@@ -1,0 +1,131 @@
+{
+  "id": "PC-000311",
+  "no": 311,
+  "title": "Operational principles for the limits of quantum Bell correlations",
+  "summary": "What device-independent physical or informational principles, without assuming quantum state spaces, exactly select quantum correlations among finite two-party nonsignaling distributions?",
+  "statement": "In a bipartite Bell scenario with finitely many measurement settings and outcomes per party, quantum theory defines three sets of conditional outcome distributions P(a,b|x,y): the tensor-product quantum set Q, its closure Q_qa, and the commuting-operator set Q_qc, with Q ⊆ Q_qa ⊆ Q_qc. Both inclusions are strict in some scenarios: the first by Slofstra's non-closure theorem, the second as a consequence of MIP* = RE. Quantum correlations violate Bell inequalities only up to Tsirelson-type bounds, whereas the no-signalling condition alone also admits stronger correlations such as Popescu-Rohrlich boxes. Find a physical principle, or a finite set of principles, stated without presupposing the Hilbert-space formalism, such that the no-signalling correlations satisfying it coincide exactly with the quantum set (Q, Q_qa or Q_qc) in every finite bipartite Bell scenario. The sought form is device-independent: a constraint on the observed input-output statistics or on the performance of information-processing tasks, in the manner of information causality, macroscopic locality, local orthogonality or nontrivial communication complexity. The proposed principles of this kind are known or reported not to single out the quantum set in general, because supra-quantum correlations satisfy them. A derivation that instead assumes structural properties of measurements (for example that every observable admits an ideal, repeatable and non-disturbing measurement) addresses a related but weaker form of the question and should be reported as such.",
+  "field": "quantum_information",
+  "sub": "bell-nonlocality",
+  "also": [
+    "quantum_physics",
+    "mathematical_physics"
+  ],
+  "tags": [
+    "Bell inequalities",
+    "nonsignalling correlations",
+    "information causality",
+    "device-independent principles"
+  ],
+  "type": "construction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 1994,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-11-29",
+  "sources": [
+    {
+      "venue": "Foundations of Physics",
+      "year": 1994,
+      "url": "https://www.informationphilosopher.com/solutions/scientists/bell/Popescu_Rohrlich.pdf",
+      "role": "posed"
+    },
+    {
+      "title": "No-Disturbance-without-Uncertainty generates the Quantum set in the simplest Bell scenario",
+      "venue": "arXiv preprint (v1, Oct 2026)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.08749",
+      "role": "progress"
+    },
+    {
+      "title": "Plenitude of ideal correlations explains quantum theory",
+      "venue": "arXiv preprint (v1, 16 Nov 2026)",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.21448",
+      "role": "progress"
+    },
+    {
+      "title": "Information Causality Characterizes the Set of Quantum Correlationsin the Simplest Bell Scenario",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org:443/html/2609.10508v1",
+      "role": "progress"
+    },
+    {
+      "title": "Information causality does not single out the set of quantum correlations",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org:443/html/2610.06604v1",
+      "role": "progress"
+    },
+    {
+      "title": "Information causality does not single out the set of quantum correlations",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org:443/html/2610.06604v1",
+      "role": "restated as open"
+    },
+    {
+      "venue": "arXiv",
+      "year": 2007,
+      "url": "https://arxiv.org:443/pdf/quant-ph/0702021",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "A 2026 preprint refuted the general sufficiency of information causality via post-quantum counterexamples with three binary settings per party, even as a separate 2026 preprint claims generalized IC recovers the 2-setting boundary (characterized mathematically by Barizien and Bancal in 2025).",
+      "url": "https://arxiv.org/abs/2610.06604",
+      "locator": "Abstract"
+    },
+    {
+      "text": "A 2026 preprint proved that the convex hull of no-signalling behaviors satisfying common-overlap no-disturbance-without-uncertainty equals the finite-dimensional quantum set whenever one party has 2 binary settings and the other has arbitrary finite settings and outcomes.",
+      "url": "https://arxiv.org/abs/2610.08749",
+      "locator": "Abstract"
+    },
+    {
+      "text": "A 2026 preprint showed that Plenitude of Ideal Correlations (PIC) recovers the commuting quantum set Q(S) in every Bell and contextuality scenario, addressing the weaker structural-measurement form rather than a purely device-independent principle.",
+      "url": "https://arxiv.org/abs/2611.21448",
+      "locator": "Sec. I, Sec. III"
+    },
+    {
+      "text": "Xiao Cui (2026) built an offline verifier for rational Gram certificates of bipartite quantum full correlators and PSD dual XOR-score bounds, accepting a CHSH certificate and rejecting a forged PR-box certificate via a non-tight 17/6 CHSH upper bound.",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1",
+      "locator": ""
+    }
+  ],
+  "still_open": "Find a purely device-independent physical principle (or finite set of principles), stated without assuming Hilbert-space structure or structural ideal-measurement properties, whose satisfied no-signalling correlations coincide exactly with Q, Q_qa, or Q_qc in every finite bipartite Bell scenario.",
+  "difficulty": 3,
+  "entry_point": "Test whether a proposed principle excludes known almost-quantum correlations in the simplest scenarios using NPA hierarchy computations.",
+  "importance": 3,
+  "importance_why": "A principle recovering exactly the quantum correlation set would explain the limits of quantum nonlocality from physical assumptions without Hilbert space.",
+  "community_solutions": [
+    {
+      "issue": 1,
+      "problem": "PC-311",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1",
+      "result": "This offline checker verifies rational Gram certificates for bipartite quantum full correlators and positive semidefinite dual certificates for XOR-score bounds. It accepts a valid CHSH correlator certificate, rejects a forged PR-box Gram certificate, and certifies that the PR-box score of 4 exceeds a valid, non-tight rational upper bound of 17/6.",
+      "status": "AI-checked",
+      "contributors": [
+        {
+          "name": "Xiao Cui",
+          "affiliation": "Independent researcher"
+        }
+      ],
+      "grade": "C",
+      "verification_report": [
+        {
+          "checker": "GPT-6.2 Sol (Codex CLI)",
+          "checked": "The system ran the code and verified 6 of 6 claims. It consulted 7 literature sources. Closest related result: The verified 17/6 is looser than the sharp CHSH value 2√2 (Wehner, quant-ph/0510076, §II) and than Naceur et al.’s independent certified rational bound of approximately 2.828427125402 on the same score, obtained in a broader exact Bell-bound framework (10.22331/q-2026-10-28-2254, §5, Eq. 64).",
+          "limits": "0 claims were left unverified. No human or expert confirmation was performed. The mathematical claims are established. Cleve et al. §5.3 supplies the full-correlator characterization and XOR optimization, and Wehner §II supplies the diagonal-slack dual. The independent Naceur e The pinned check_output.txt still records 16 tests and omits the new long-score regression. Refresh the saved output and accompanying log against this revision so the arc AI assistance is disclosed. The materials contain a short work log and saved output. The intake and pinned archive supply no full trajectory, so the historical developmen"
+        }
+      ],
+      "date": "2026-12-05",
+      "materials": "https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-contributions/tree/main/solutions/PC-000311/i1",
+      "materials_original": "https://github.com/2018cx/pc311-verifier",
+      "made_with": "an OpenAI model (version not stated)"
+    }
+  ],
+  "community_status": "advanced by the community"
+}

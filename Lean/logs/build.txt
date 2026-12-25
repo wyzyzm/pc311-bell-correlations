@@ -1,0 +1,20 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+OK  PC311/Deck.lean
+OK  PC311/Projection.lean
+OK  PC311/Scores.lean
+OK  PC311/Separation.lean
+OK  PC311/Swaps.lean
+OK  PC311/Certificate.lean
+OK  PC311/Detector.lean
+OK  PC311/Kernel.lean
+OK  PC311/Transfer.lean
+OK  PC311/Walsh.lean
+OK  PC311/GNS.lean
+OK  PC311/Bell.lean
+OK  PC311/Lottery.lean
+OK  PC311/Noise.lean
+OK  PC311/Power.lean
+OK  PC311.lean
+15 modules checked from source. 219 public theorems audited.
+Axioms used: Classical.choice, Quot.sound, propext
+PASS

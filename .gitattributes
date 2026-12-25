@@ -1,0 +1,4 @@
+* -text
+*.html linguist-generated=true
+*.pdf binary
+*.lean linguist-language=Lean

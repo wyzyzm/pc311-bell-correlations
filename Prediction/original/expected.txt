@@ -1,0 +1,3 @@
+PC-311 2 outcomes, success 4/9 queries 4/9 distance >= 1/8
+PC-311 3 outcomes, success 13/27 queries 4/9 distance >= 1/24
+PC-311 deterministic local strategies: 16 x 3 PASS

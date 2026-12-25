@@ -1,0 +1,7 @@
+Prediction/PC311.pdf: 11 pages, 24 outline entries, 18 links
+Finite/PC311_finite.pdf: 9 pages, 19 outline entries, 10 links
+Noise/PC311_noise_theorem.pdf: 4 pages, 6 outline entries, 5 links
+4 original files byte-identical to PC-311_agent_handoff.zip
+All original report hashes passed.
+15 Lean modules byte-identical to checked sources.
+All 219 public declaration audits identical between project and separate offline build.
